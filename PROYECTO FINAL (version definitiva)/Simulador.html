@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simulador</title>
+  <link rel="stylesheet" href="css/simulador.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Russo+One&display=swap" rel="stylesheet">
+<script src="js/simulador.js" defer></script>
+</head>
+
+<body>
+ 
+  <div id="hamburger">&#9776;</div>
+
+<!-- Menú lateral -->
+<nav id="sidebar">
+  <ul>
+    <li>
+      <img src="img/inicio-simbolo.svg" alt="inicio">
+      <a href="inicio.html">Inicio</a>
+    </li>
+    <li>
+      
+      <img src="img/creador-contraseñas.svg" alt="sobre nosotros">
+      <a href="generador_contraseñas.html">Creador de contraseñas</a>
+    </li>
+    <li>
+      <img src="img/simulador-ataque.png" alt="simulador de ataque">
+      <a href="Simulador.html">Simulador de Ataque</a>
+    
+    </li>
+  </ul>
+</nav>
+
+<!-- Menú lateral -->
+<nav id="sidebar"> ... </nav>
+
+<!-- AGREGAR: overlay para cerrar el menú al hacer clic fuera -->
+<div id="overlay" aria-hidden="true"></div>
+
+
+
+  <!-- Página principal -->
+  <div class="page" id="page">
+    <!-- Header con hamburguesa -->
+    <header class="header">
+      <button id="toggleBtn" class="rayitas">☰</button>
+      <h1 class="Titulo">Simulación de Fuerza Bruta</h1>
+    </header>
+
+    <main class="contenido">
+      <!-- Sección Simulación -->
+      <section id="simulacion" class="Subtitulo">
+        <h2>Configuración de la simulación</h2>
+        <form class="form">
+          <div class="form__group">
+            <label for="passwordObjetivo">Ingrese la Contraseña</label>
+            <input id="passwordObjetivo" type="text" placeholder="ej. Pa55w0rd!" />
+          </div>
+
+          <div class="form__group">
+            <label for="velocidad">Velocidad del atacante</label>
+            <select id="velocidad">
+              <option value="1e6">PC hogareña (~1 millón intentos/s)</option>
+              <option value="1e8">GPU gamer (~100 millones intentos/s)</option>
+              <option value="1e10">Supercomputadora (~10 mil millones intentos/s)</option>
+              <option value="1e12">Botnet global (~1 billón intentos/s)</option>
+            </select>
+          </div>
+
+
+          <button type="button" class="btn">Iniciar Simulación</button>
+        </form>
+      </section>
+
+      <!-- Resultados -->
+      <section id="resultados" class="card">
+        <h2>Resultados</h2>
+        <p><b>La seguridad de tu contraseña:</b> —</p>
+        <p><b>Tiempo estimado:</b> —</p>
+      </section>
+    </main>
+
+
+    <footer class="footerrr">
+
+      <div class="redes">
+        <a href="https://www.instagram.com/th_go.ssj/" >Thiago (Full Stack Developer, Technical Lead)</a>
+        <a href="https://www.instagram.com/martin_molina4244/" >Dylan (Backend Developer, UX/UI Designer)</a>
+      </div>
+  
+    </footer>
+
+
+    <footer class="footer">
+      <p>© 2025 PassWorld— Uso educativo.</p>
+    </footer>
+  </div>
+
+
+  <!-- Modal emergente -->
+<div id="modalOverlay">
+  <div id="modalBox">
+    <h2>Resultados</h2>
+    <p id="modalStrength"><b>Solidez:</b> —</p>
+    <p id="modalTime"><b>Tiempo estimado:</b> —</p>
+    <button class="okBtn">OK</button>
+  </div>
+</div>
+
+</body>
+</html>

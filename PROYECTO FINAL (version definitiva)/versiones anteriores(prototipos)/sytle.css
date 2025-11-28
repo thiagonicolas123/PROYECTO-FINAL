@@ -1,0 +1,88 @@
+* {
+    padding: 0px;
+    margin: 0px;
+     
+}
+
+.subtitulo {
+    padding-top: 25px;
+    padding-bottom: 15px;
+    text-align: center;
+    color: aliceblue;
+    font-size: 25px;
+    font-family: "Gugi", sans-serif;
+}
+
+.texto_principal {
+
+    background-color: #0B2447;
+}
+
+.titulo_opciones {
+    display: flex;
+    justify-content: center;
+    padding-top: 5em;
+    font-family: "Lexend", sans-serif;
+
+}
+
+.Generacion {
+    background-color: #576CBC;
+
+
+}
+
+.opciones {
+    background-color: #576CBC;
+    text-align: center;
+    font-family: "Lexend", sans-serif;
+
+}
+
+.caja_contraseña {
+    text-align: center;
+    padding-top: 3em;
+    font-size: 25 px;
+    background-color: #19376D;
+    color: rgb(255, 255, 255);
+    font-family: "Figtree", sans-serif;
+}
+
+.informacion {
+
+    background-color: #576CBC;
+    padding-top: 3em;
+    text-align: center;
+    font-family: "Lexend", sans-serif;
+    padding-left: 30%;
+}
+
+.redes {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  gap: 4px; 
+  padding-top: 60px;
+}
+
+
+.footer {
+  background-color: #A5D7E8; /* Color del fondo */
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.redes a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  font-family: "Lexend", sans-serif;
+  font-size: 18px;
+  transition: color 0.3s ease;
+  
+}
+
+.redes a:hover {
+  color: #576CBC; /* Cambia el color al pasar el mouse */
+  
+}

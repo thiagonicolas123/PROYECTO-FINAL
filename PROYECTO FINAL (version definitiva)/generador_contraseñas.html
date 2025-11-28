@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gugi&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Russo+One&display=swap" rel="stylesheet">
+  <title>Passworld</title>
+  <link rel="stylesheet" href="css/generador_contraseñas.css" />
+  <script src="js/generador_contraseñas.js" defer></script>
+</head>
+
+<body>
+
+
+  <!-- Botón hamburguesa -->
+<div id="hamburger">&#9776;</div>
+
+<!-- Menú lateral -->
+<nav id="sidebar">
+  <ul>
+    <li>
+      <img src="img/inicio-simbolo.svg" alt="inicio">
+      <a href="inicio.html">Inicio</a>
+    </li>
+    <li>
+      
+      <img src="img/creador-contraseñas.svg" alt="sobre nosotros">
+      <a href="generador_contraseñas.html">Creador de contraseñas</a>
+    </li>
+    <li>
+      <img src="img/simulador-ataque.png" alt="simulador de ataque">
+      <a href="Simulador.html">Simulador de ataque</a>
+    </li>
+  </ul>
+</nav>
+ 
+
+
+
+
+
+
+
+  <header class="texto_principal">
+    <div class="subtitulo">
+      <h1>Protegé tus cuentas con contraseñas fuertes</h1>
+      <p>Generá claves únicas y seguras para evitar riesgos.</p>
+    </div>
+  </header>
+
+  <main class="caja_decontraseña">
+    <section class="caja_contraseña">
+      <h2>Generador de Contraseñas</h2>
+      <div class="texto_contraseña">
+        <input type="text" id="output" placeholder="Tu contraseña aparecerá acá">
+        <button id="generate">Generar</button>
+        <label>
+          <input id="numeritos" type="number" min="8" max="28" value="12">
+        </label>
+      </div>
+      
+      <!-- Nuevo campo para que el usuario agregue texto propio -->
+      <div class="texto_extra">
+        <label for="inputPersonalizado">Palabra personalizada:</label>
+        <input type="text" id="inputPersonalizado" placeholder="Ej: MiNombre123!">
+      </div>      
+
+    </section>
+
+
+    <section class="Generacion">
+      <h3 class="titulo_opciones">Opciones de generación</h3>
+      <form class="opciones">
+        <label><input class="boton1" type="checkbox" checked> Incluir mayúsculas</label>
+        <label><input class="boton2" type="checkbox" checked> Incluir minúsculas</label>
+        <label><input class="boton3" type="checkbox"> Incluir números</label>
+        <label><input class="boton4" type="checkbox"> Incluir símbolos</label>
+        
+      </form>
+    </section>
+
+    
+
+    <section class="informacion">
+      <section class="seguridad">
+        <h2>¿Por qué es importante tener una buena contraseña?</h2>
+        <p>
+          Una contraseña segura es la primera línea de defensa frente a ataques y accesos no autorizados. 
+          No solo protege tu información personal, sino también tus cuentas bancarias, redes sociales y correos electrónicos. 
+          A continuación, se detallan sus características, ventajas y desventajas:
+        </p>
+      
+        <h3>Características de una buena contraseña</h3>
+        <ul>
+          <li>Debe tener al menos 12 caracteres.</li>
+          <li>Incluir letras mayúsculas y minúsculas.</li>
+          <li>Agregar números y símbolos especiales.</li>
+          <li>No contener palabras comunes o datos personales.</li>
+        </ul>
+      
+        <h3>Ventajas</h3>
+        <ul>
+          <li>Mayor seguridad frente a ciberataques.</li>
+          <li>Protección de información personal y financiera.</li>
+          <li>Evita accesos no autorizados a tus cuentas.</li>
+        </ul>
+      
+        <h3>Desventajas</h3>
+        <ul>
+          <li>Pueden ser difíciles de recordar si son muy complejas.</li>
+          <li>Si no se usan gestores de contraseñas, es fácil olvidarlas.</li>
+          <li>No garantizan seguridad absoluta si se reutilizan en varias cuentas.</li>
+        </ul>
+      </section>
+      
+  
+    </section>
+  </main>
+
+  <footer class="footerrr">
+
+    <div class="redes">
+      <a href="https://www.instagram.com/th_go.ssj/" >Thiago (Full Stack Developer, Technical Lead)</a>
+      <a href="https://www.instagram.com/martin_molina4244/" >Dylan (Backend Developer, UX/UI Designer)</a>
+    </div>
+
+  </footer>
+
+
+<footer class="footerr">
+      <p>© 2025 PassWorld— Uso educativo.</p>
+    </footer>
+
+
+
+</body>
+
+</html>
